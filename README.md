@@ -27,7 +27,7 @@ Transformo ideia em produto: do protótipo à interface, da API ao banco de dado
 
 | Área | Tecnologias |
 | :-- | :-- |
-| **Front-end** | ![React](https://img.shields.io/badge/React-111A2E?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-111A2E?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-111A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Next.js](https://img.shields.io/badge/Next.js-111A2E?style=flat-square&logo=nextdotjs&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-111A2E?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-111A2E?style=flat-square&logo=css&logoColor=1572B6) ![Sass](https://img.shields.io/badge/Sass-111A2E?style=flat-square&logo=sass&logoColor=CC6699) ![GSAP](https://img.shields.io/badge/GSAP-111A2E?style=flat-square&logo=greensock&logoColor=88CE02) |
+| **Front-end** | ![React](https://img.shields.io/badge/React-111A2E?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-111A2E?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-111A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML](https://img.shields.io/badge/HTML-111A2E?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-111A2E?style=flat-square&logo=css&logoColor=1572B6) ![GSAP](https://img.shields.io/badge/GSAP-111A2E?style=flat-square&logo=greensock&logoColor=88CE02) |
 | **Mobile** | ![React Native](https://img.shields.io/badge/React%20Native-111A2E?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-111A2E?style=flat-square&logo=expo&logoColor=white) |
 | **Back-end** | ![Java](https://img.shields.io/badge/Java-111A2E?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-111A2E?style=flat-square&logo=spring&logoColor=6DB33F) ![Node.js](https://img.shields.io/badge/Node.js-111A2E?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-111A2E?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-111A2E?style=flat-square&logo=python&logoColor=3776AB) ![PHP](https://img.shields.io/badge/PHP-111A2E?style=flat-square&logo=php&logoColor=777BB4) |
 | **Desktop** | ![VB.NET](https://img.shields.io/badge/VB.NET-111A2E?style=flat-square&logo=dotnet&logoColor=512BD4) |
@@ -51,7 +51,7 @@ Transformo ideia em produto: do protótipo à interface, da API ao banco de dado
 | **[Agenda de Manutenções](https://github.com/Eduardo-Franco28/agenda_imobiliaria)** | Ordens de serviço para imobiliária, parte de um conjunto de sistemas internos (jurídico, rescisões, checklists). | JavaScript · Supabase · Vercel |
 | **[Danilo Rocha · Personal](https://treinadordanrocha.com/)** | Landing page de consultoria fitness com animações conduzidas por scroll. | HTML · CSS · JavaScript · GSAP |
 | **[Cred Finanças](https://credfinancas.com.br/)** | Site institucional de soluções financeiras, focado em conversão. | HTML · CSS · JavaScript · GSAP |
-| **[Portfólio](https://eduardofranco.pages.dev)** | Meu portfólio, com animações em GSAP e scroll suave. | React · Vite · Sass · GSAP |
+| **[Portfólio](https://eduardofranco.pages.dev)** | Meu portfólio, com animações em GSAP e scroll suave. | React · Vite · GSAP |
 
 ## Estudando agora
 
